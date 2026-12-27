@@ -1,0 +1,19 @@
+# legaltech-account-deletion-java
+
+> A Spring-style Java example that revokes every session before deleting a legal-tech account.
+
+## What this repository proves
+
+User outcome: A readable deletion workflow that closes sessions and the account key in a deliberate order.
+Use case: GDPR account deletion
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `baseUrl = "https://api.infrai.cc"`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/legaltech/AccountDeletionDecisionTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
